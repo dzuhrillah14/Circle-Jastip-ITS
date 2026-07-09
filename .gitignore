@@ -1,0 +1,170 @@
+# ==================================================
+# Flutter / Dart
+# ==================================================
+
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+
+.flutter-plugins
+.flutter-plugins-dependencies
+
+build/
+**/build/
+
+coverage/
+
+**/doc/api/
+
+
+# ==================================================
+# Dart / Temporary Files
+# ==================================================
+
+*.class
+*.log
+*.pyc
+*.swp
+*.tmp
+*.bak
+
+
+# ==================================================
+# OS Generated
+# ==================================================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+
+# ==================================================
+# IDE
+# ==================================================
+
+*.iml
+*.ipr
+*.iws
+
+.idea/
+
+.vscode/
+
+
+# ==================================================
+# Android
+# ==================================================
+
+.gradle/
+
+android/.gradle/
+
+android/local.properties
+
+android/build/
+
+android/app/build/
+
+android/app/debug/
+
+android/app/profile/
+
+android/app/release/
+
+android/app/google-services.json
+
+
+# ==================================================
+# iOS
+# ==================================================
+
+ios/Flutter/.last_build_id
+
+Pods/
+
+DerivedData/
+
+*.xcworkspace
+
+*.xcuserstate
+
+
+# ==================================================
+# Flutter Generated
+# ==================================================
+
+app.*.symbols
+
+app.*.map.json
+
+
+# ==================================================
+# Firebase
+# ==================================================
+
+firebase-debug.log
+
+firestore-debug.log
+
+ui-debug.log
+
+.firebase/
+
+
+# ==================================================
+# Firebase Functions
+# ==================================================
+
+functions/node_modules/
+
+functions/.firebase/
+
+npm-debug.log
+
+
+# ==================================================
+# Environment / Secret
+# ==================================================
+
+.env
+
+.env.*
+
+*.keystore
+
+*.jks
+
+
+# ==================================================
+# Backup / Archive
+# ==================================================
+
+*.zip
+
+*.rar
+
+*.7z
+
+
+# ==================================================
+# Database Local
+# ==================================================
+
+*.db
+
+*.sqlite
+
+*.sqlite3
+
+
+# ==================================================
+# Circle Jastip ITS
+# ==================================================
+
+lib.zip
+local.properties
+
+# AI tools
+.agents/
+skills-lock.json

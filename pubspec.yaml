@@ -1,0 +1,49 @@
+name: circle_jastip_its
+description: Aplikasi Circle Jastip ITS
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.12
+  firebase_storage: ^12.4.10
+  firebase_messaging: ^15.2.10
+
+  provider: ^6.1.5
+
+  image_picker: ^1.1.2
+
+  geolocator: ^13.0.2
+  permission_handler: ^11.3.1
+
+  google_maps_flutter: ^2.17.1
+
+  flutter_local_notifications: ^17.2.4
+
+  sqflite: ^2.4.2
+  path: ^1.9.1
+
+  intl: ^0.19.0
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.png
